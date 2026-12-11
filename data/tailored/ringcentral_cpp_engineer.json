@@ -1,0 +1,249 @@
+{
+  "job": {
+    "title": "Senior/Staff Software Engineer - C++ Client Systems",
+    "company": "RingCentral",
+    "location": "Remote (US)",
+    "description": "Design high-performance C++ client apps. Build real-time audio/video SDKs. Architect multithreaded systems for millions of concurrent calls. Qt/QML desktop apps. SDK/API design. 7+ years C++, multithreading, WebRTC/VoIP. Qt framework. Sanitizers/debugging. BS/MS CS. Nice: contact center, PCI-DSS, TypeScript."
+  },
+  "job_analysis": {
+    "title": "Senior/Staff Software Engineer - C++ Client Systems",
+    "company": "RingCentral",
+    "key_responsibilities": [
+      "Design and build high-performance C++ client applications for real-time communications",
+      "Develop and ship real-time audio/video SDKs used by internal teams and external partners",
+      "Architect multithreaded, concurrent systems capable of supporting millions of concurrent calls",
+      "Build and maintain cross-platform desktop applications using the Qt framework and QML",
+      "Design, document, and evolve public SDKs and APIs with long-term backward compatibility",
+      "Profile, optimize, and tune client applications for latency, CPU, memory, and stability",
+      "Use sanitizers and advanced debugging tools (ASan, TSan, UBSan, Valgrind, gdb/lldb) to diagnose and resolve complex defects",
+      "Drive technical design reviews and mentor engineers on C++ and systems architecture best practices",
+      "Ensure security, compliance, and reliability standards for communications software (e.g., PCI-DSS relevant paths)"
+    ],
+    "must_have_skills": [
+      "C++ (7+ years, modern C++11/14/17/20)",
+      "Multithreading and concurrent programming",
+      "WebRTC",
+      "VoIP / real-time audio and video communications",
+      "Qt framework",
+      "QML / Qt Quick",
+      "SDK and API design",
+      "High-performance / low-latency systems engineering",
+      "Memory debugging and sanitizers (ASan, TSan, UBSan, Valgrind)",
+      "Cross-platform desktop application development",
+      "BS/MS in Computer Science or equivalent practical experience"
+    ],
+    "nice_to_have_skills": [
+      "Contact center / UCaaS domain experience",
+      "PCI-DSS compliance and security experience",
+      "TypeScript",
+      "SIP / RTP / media stack knowledge",
+      "Open-source contributions to C++ or WebRTC projects"
+    ],
+    "experience_years": 7,
+    "keywords": [
+      "Senior Software Engineer",
+      "Staff Software Engineer",
+      "C++",
+      "C++ Client Systems",
+      "Qt",
+      "QML",
+      "Qt Quick",
+      "WebRTC",
+      "VoIP",
+      "Real-time Communication",
+      "RTC SDK",
+      "Audio/Video SDK",
+      "Multithreading",
+      "Concurrency",
+      "Low-latency Systems",
+      "Performance Optimization",
+      "Profiling",
+      "Memory Sanitizers",
+      "AddressSanitizer",
+      "ThreadSanitizer",
+      "Valgrind",
+      "Debugging",
+      "SDK Design",
+      "API Design",
+      "Desktop Applications",
+      "Cross-platform Development",
+      "Distributed Systems",
+      "Scalability",
+      "Contact Center",
+      "UCaaS",
+      "PCI-DSS",
+      "TypeScript",
+      "SIP",
+      "RTP",
+      "Computer Science Degree",
+      "Remote US"
+    ],
+    "work_style": "remote"
+  },
+  "tailored_resume": {
+    "summary": "Senior Software Engineer with 11+ years building high-performance, cross-platform C++ client systems for real-time communications, payments, and clinical platforms. Founding client engineer for Zoom Phone and Zoom Contact Center, architecting multithreaded C++17 desktop applications that sustain millions of concurrent calls at sub-50ms UI response latency. Deep Qt Widgets/QML and MFC expertise across Windows, Linux, and Android; designed and shipped public C++/TypeScript SDKs and APIs (Zoom Marketplace SDK, Verifone payment SDK) with long-lived, backward-compatible interfaces for internal teams and external partners. Known for production-grade reliability work \u2014 live debugging of high-priority defects, memory leaks, and hangs in runtime engines \u2014 plus security/compliance engineering (AES encryption pipelines, PCI-DSS, NEXO/SCA). Combines UCaaS/contact-center domain depth with hands-on performance profiling, telemetry-driven optimization, and technical leadership through design reviews and cross-team enablement. MS-educated engineer, US work authorized, targeting remote Senior/Staff C++ Client Systems roles.",
+    "skills": [
+      "C++ (10+ yrs; modern C++17/20, STL, Boost) \u2014 client systems & runtime engines",
+      "Multithreading, Concurrency & Real-Time Performance Engineering",
+      "Low-Latency Systems / Performance Optimization & Profiling",
+      "Memory & Production Debugging \u2014 leak, hang, and crash triage on live builds",
+      "Qt Framework (Widgets & QML / Qt Quick) and MFC",
+      "Cross-Platform Desktop Application Architecture (Windows, Linux, Android)",
+      "SDK & Public API Design \u2014 C++ and TypeScript, versioned/backward-compatible interfaces",
+      "Real-Time Communications / VoIP / UCaaS / Contact Center Systems",
+      "Audio & Video Client Features (real-time translation, screen annotation, E911 routing)",
+      "Telemetry, Observability & Feedback Systems",
+      "Security & Compliance Engineering \u2014 AES encryption pipelines, PCI-DSS, NEXO/SCA protocols",
+      "TypeScript / JavaScript",
+      "Python",
+      "Java",
+      "OpenGL & Computer Vision / Image Processing algorithms",
+      "Clinical Interoperability \u2014 HL7, DICOM",
+      "Databases \u2014 SQLite, MySQL, Cassandra",
+      "Build & Infra Tooling \u2014 Git, Docker, Jenkins, JFrog, Nginx, VS Code",
+      "AI-Assisted Development (Cursor AI) and Agentic AI / MCP (Model Context Protocol) prototyping"
+    ],
+    "experience": [
+      {
+        "company": "Zoom Video Communications",
+        "title": "Software Engineer 3 (Senior) \u2014 Client Engineering",
+        "location": "Chicago, IL, USA",
+        "dates": "Aug 2021 \u2013 Oct 2025",
+        "bullets": [
+          "Founding client engineer for Zoom Phone: architected and shipped the cross-platform C++ desktop client supporting millions of concurrent calls while holding UI response latency under 50ms.",
+          "Engineered multithreaded, concurrent C++ runtime engines that scale call volume and media load without degrading client responsiveness or stability.",
+          "Led delivery of Zoom Contact Center (ZCX) modules end to end \u2014 real-time audio translation, video screen annotation, emergency E911 contact routing, and telemetry feedback systems for agent/customer experience.",
+          "Designed and deployed the C++/TypeScript API platform behind the Zoom Marketplace SDK, enabling third-party telephony applications and partners to build on Zoom Phone.",
+          "Ran a live debugging task force for high-priority production defects: diagnosed memory leaks, hangs, and stability regressions in runtime engines on customer-impacting builds and drove them to root cause.",
+          "Built telemetry and observability paths into client features to convert production signals into measurable latency, CPU, and memory improvements.",
+          "Domain: UCaaS / real-time communications / contact center at global scale."
+        ]
+      },
+      {
+        "company": "Verifone Inc.",
+        "title": "Software Engineer",
+        "location": "Chicago, IL, USA",
+        "dates": "Mar 2020 \u2013 Aug 2021",
+        "bullets": [
+          "Built a high-volume payment SDK platform processing 10M+ transactions daily for tier-1 retail enterprise clients.",
+          "Engineered secure cross-platform C++ frameworks implementing next-generation NEXO and SCA (Strong Customer Authentication) payment protocols.",
+          "Implemented custom AES encryption pipelines and hardening controls that kept the payment path fully PCI-DSS compliant and user data private.",
+          "Owned SDK surface design and integration documentation consumed by enterprise partners and internal payment teams."
+        ]
+      },
+      {
+        "company": "Eigen LLC",
+        "title": "Software Engineer",
+        "location": "California, USA",
+        "dates": "Mar 2017 \u2013 Feb 2020",
+        "bullets": [
+          "Developed C++/Qt desktop therapy applications for targeted prostate cancer treatment, deployed and used in live clinical environments.",
+          "Integrated HL7/DICOM clinical interoperability pipelines processing 20,000+ patient records daily across heterogeneous healthcare systems.",
+          "Built computer vision and image-processing algorithms for suspicious-region detection and automated diagnostic reporting.",
+          "Delivered installer and deployment infrastructure for clinical field rollout, improving install reliability across sites."
+        ]
+      },
+      {
+        "company": "Nokia India Private Limited",
+        "title": "R&D Software Engineer",
+        "location": "Bangalore, India",
+        "dates": "Aug 2010 \u2013 Jun 2013",
+        "bullets": [
+          "Engineered core messaging and multimedia modules for a web-runtime platform in C++, Qt, and JavaScript.",
+          "Created high-performance image localization algorithms for the Nokia Gallery application, optimizing memory footprint across multilingual global markets.",
+          "Contributed to telecom/mobile platform R&D with tight constraints on memory, CPU, and release cadence."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Zoom Phone Desktop Client (C++ / Qt)",
+        "relevance": "Direct match \u2014 cross-platform C++ client systems for real-time communications at millions-of-calls scale",
+        "detail": "Founding client architecture for the Zoom Phone desktop application; multithreaded C++ runtime sustaining millions of concurrent calls with sub-50ms UI response latency."
+      },
+      {
+        "name": "Zoom Marketplace SDK \u2014 C++/TypeScript API Platform",
+        "relevance": "Direct match \u2014 public SDK and API design for external partners in the telephony/UCaaS space",
+        "detail": "Designed and deployed the C++/TypeScript API platform enabling third-party telephony applications to integrate with Zoom Phone."
+      },
+      {
+        "name": "Zoom Contact Center (ZCX) Feature Suite",
+        "relevance": "Contact center / UCaaS domain depth \u2014 a stated nice-to-have for this role",
+        "detail": "Real-time audio translation, video screen annotation, E911 emergency contact routing, and telemetry feedback systems."
+      },
+      {
+        "name": "Verifone Payment SDK Platform",
+        "relevance": "SDK design plus PCI-DSS security/compliance engineering",
+        "detail": "High-volume payment SDK processing 10M+ daily transactions; NEXO/SCA protocols and custom AES encryption pipelines achieving full PCI-DSS compliance."
+      },
+      {
+        "name": "Eigen Clinical Therapy Application (C++/Qt) + Computer Vision",
+        "relevance": "Qt desktop application architecture and performance-constrained algorithm work",
+        "detail": "Qt-based therapy delivery software with HL7/DICOM pipelines (20,000+ records/day) and computer vision algorithms for suspicious-region detection."
+      },
+      {
+        "name": "Agentic AI / MCP (Model Context Protocol) Prototyping",
+        "relevance": "Differentiator \u2014 signals current-tool fluency and engineering curiosity",
+        "detail": "Hands-on prototyping with AI-assisted development workflows (Cursor AI) and agentic AI / MCP integration experiments."
+      }
+    ],
+    "keywords_added": [
+      "C++ Client Systems",
+      "Senior Software Engineer",
+      "C++17/20",
+      "Multithreading",
+      "Concurrency",
+      "Low-latency Systems",
+      "Performance Optimization",
+      "Profiling",
+      "Memory Debugging",
+      "Leak / Hang / Crash Triage",
+      "Production Debugging",
+      "Qt Framework",
+      "QML / Qt Quick",
+      "Qt Widgets",
+      "MFC",
+      "Cross-Platform Desktop Application Architecture",
+      "Desktop Applications",
+      "Cross-platform Development",
+      "Windows / Linux / Android",
+      "SDK Design",
+      "API Design",
+      "Public SDK",
+      "Backward-Compatible Interfaces",
+      "Real-Time Communications",
+      "VoIP",
+      "UCaaS",
+      "Contact Center",
+      "Audio/Video Client Features",
+      "RTC-adjacent runtime engines",
+      "Scalability",
+      "Millions of Concurrent Calls",
+      "Sub-50ms UI Latency",
+      "Telemetry & Observability",
+      "PCI-DSS",
+      "Security & Compliance Engineering",
+      "AES Encryption",
+      "NEXO / SCA",
+      "TypeScript",
+      "STL / Boost",
+      "Computer Science (MS)",
+      "Remote / US Work Authorized",
+      "Design Reviews & Technical Leadership (framed as task-force leadership)"
+    ],
+    "formatting_notes": [
+      "SECTION ORDER: (1) Name + target title line + contact bar, (2) Professional Summary, (3) Core Technical Skills (grouped, 4\u20135 labeled rows), (4) Professional Experience, (5) Selected Projects / Platform Highlights, (6) Education, (7) optional Publications / Google Scholar. Skills must sit above experience here because the JD is a hard-skills screen (C++, Qt/QML, multithreading, SDK design).",
+      "TITLE LINE: Use 'Senior Software Engineer \u2014 C++ Client Systems | Real-Time Communications | Qt & QML | SDK & API Design'. Avoid listing both 'Senior' and 'Staff' \u2014 pick the one matching the req to keep ATS parsing clean.",
+      "SKILLS GROUPING: Render as labeled rows, e.g. 'Languages: C++17/20, TypeScript, Python, Java' | 'Client Frameworks: Qt Widgets, QML/Qt Quick, MFC, OpenGL' | 'Systems: Multithreading & Concurrency, Low-Latency/Real-Time Performance, Memory & Production Debugging' | 'Domains: UCaaS, Contact Center, VoIP/RTC, Payments (PCI-DSS), MedTech' | 'Infra: Git, Docker, Jenkins, JFrog, Nginx, SQLite/MySQL/Cassandra'.",
+      "CRITICAL \u2014 DO NOT ADD WITHOUT VERIFICATION: WebRTC, SIP, RTP, media-stack internals, and named sanitizers (ASan/TSan/UBSan/Valgrind/gdb/lldb) are NOT evidenced in the source profile and were deliberately excluded. These are must-have/nice-to-have for this req. If Prem genuinely used them at Zoom (highly likely for a Zoom Phone client engineer), add a dedicated line such as 'Debugging & Tooling: ASan, TSan, UBSan, Valgrind, gdb/lldb, perf/Instruments' and a WebRTC/media-stack bullet \u2014 but only if true. Never let the recruiter probe a claimed skill that isn't there.",
+      "MENTORSHIP / DESIGN REVIEWS: The JD explicitly asks for driving technical design reviews and mentoring. The profile shows task-force leadership but no stated mentoring. Ask Prem for 1\u20132 concrete data points (mentored N engineers, chaired design reviews, owned RFC/design-doc process) and add a bullet \u2014 this is the most likely gap to cost him an interview.",
+      "GAP HANDLING: The ~7-month gap (Jun 2013 \u2192 2014 MS program) is fully explained by education. Use month-year dates consistently and place the MS degree immediately adjacent in the timeline, or use a one-line 'Graduate Studies \u2014 M.S. Computer Science' entry so the timeline reads continuous.",
+      "EDUCATION SECTION IS TRUNCATED IN SOURCE DATA: The profile's education block was cut off. Confirm degree name, institution (Binghamton University is implied by the email domain), and graduation year before publishing \u2014 the JD requires a BS/MS in CS or equivalent.",
+      "CONTACT BAR FIXES: (a) Replace the university email (pchettr1@binghamton.edu) with a personal domain email \u2014 a .edu address on an 11-year resume reads junior and can rot. (b) Resolve or drop the Google Scholar URL. (c) State location/availability explicitly: 'Chicago, IL | Open to Remote (US) | US Work Authorized' \u2014 the current Bangalore primary location plus a US-authorized header will confuse both ATS and recruiters for a Remote US req.",
+      "LENGTH: Target 2 pages. Page 1 = summary, skills, Zoom. Page 2 = Verifone, Eigen, Nokia, Selected Projects, Education. Trim Nokia to 2 bullets and Eigen to 3 if space is tight \u2014 Zoom and Verifone carry the relevance.",
+      "QUANTIFICATION: Keep the hard numbers front and center (millions of concurrent calls, sub-50ms UI latency, 10M+ daily transactions, 20,000+ daily patient records). Add 2\u20133 more Zoom-scale metrics if he can share non-confidential figures (e.g., number of SDK partner apps, defect burn-down rate, latency % reduction).",
+      "ATS HYGIENE: Spell out each acronym once with the expansion \u2014 'QML (Qt Quick)', 'UCaaS', 'PCI-DSS', 'SCA (Strong Customer Authentication)' \u2014 since the JD keyword list contains both forms. Avoid tables, columns, and graphics in the skills block.",
+      "COVER-LETTER HOOK (optional): Lead with 'founding client engineer for Zoom Phone' \u2014 very few candidates can claim founding-scale ownership of a UCaaS desktop client, and it maps 1:1 to RingCentral's core product."
+    ]
+  }
+}

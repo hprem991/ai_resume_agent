@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/profile_cache.json
+data/applications_log.json
+data/application_results.json
+data/last_search.json
+data/unscored_jobs.json
